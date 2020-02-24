@@ -15,6 +15,6 @@
 ## Pneumatics
 
 |Pneumatics|Forward|Backwards|
-|---|---|
+|---|---|---|
 |Lower Pistons|0|1|
 |Upper Pistons|2|3|
